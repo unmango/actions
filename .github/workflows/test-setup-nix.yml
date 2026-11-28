@@ -20,6 +20,8 @@ jobs:
 
       - run: nix --version
 
+      - run: test "$(nix eval --expr '[ 1 2 ] |> builtins.length')" = 2
+
   no-cachix:
     runs-on: ubuntu-latest
     steps:

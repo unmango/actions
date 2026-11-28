@@ -37,7 +37,10 @@ runs:
       if: inputs.install_nix == 'true'
       with:
         github_access_token: ${{ inputs.github_access_token }}
-        extra_nix_config: ${{ inputs.extra_nix_config }}
+        # Matches the builder VM and every clan machine.
+        extra_nix_config: |
+          extra-experimental-features = pipe-operators
+          ${{ inputs.extra_nix_config }}
 
     - if: inputs.install_nix != 'true'
       shell: bash
