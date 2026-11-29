@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.0](https://github.com/unmango/actions/compare/v2.0.0...v2.1.0) (2026-11-29)
+
+
+### Features
+
+* **setup-nix:** enable the pipe-operators experimental feature ([#113](https://github.com/unmango/actions/issues/113)) ([e3da8a6](https://github.com/unmango/actions/commit/e3da8a6653f9e4f9a0e3d1a2e861721422fbfff8))
+
 ## [2.0.0](https://github.com/unmango/actions/compare/v1.3.0...v2.0.0) (2026-10-02)
 
 
