@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.1](https://github.com/unmango/actions/compare/v2.1.0...v2.1.1) (2026-12-11)
+
+
+### Continuous Integration
+
+* join CI through flakeModules.ci ([#116](https://github.com/unmango/actions/issues/116)) ([c4c0e08](https://github.com/unmango/actions/commit/c4c0e085d93597993ac5de868e25c646e91c18ac))
+
 ## [2.1.0](https://github.com/unmango/actions/compare/v2.0.0...v2.1.0) (2026-11-29)
 
 
